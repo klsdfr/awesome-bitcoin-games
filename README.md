@@ -214,6 +214,7 @@ Bitcoin is the **setting, story, or joke** — the in-game coins aren't real. Pl
 - ⭐ **[Bitcoin Billionaire](https://apps.apple.com/us/app/bitcoin-billionaire/id911117141)** —
   Tap-to-get-rich idle clicker satire; a genuine casual classic. [Android](https://play.google.com/store/apps/details?id=com.noodlecake.bitcoin)
   `🎨 BTC-themed` `📱 Mobile` `🆓 Free` _(Noodlecake)_
+- **[HODL Hills](https://apps.apple.com/app/id6829519082)** — Ride a coin over hills shaped by Bitcoin’s price history on iPhone and iPad. `🎨 BTC-themed` `📱 Mobile` _(Free through 2014, one-time unlock for later chapters)_
 - ⭐ **[The Bitcoin Game](https://thebitcoingame.io/)** — Polished classroom Proof-of-Work
   sim: pick a nonce, hash, and race to a valid block across 10 rounds. `🎨 BTC-themed` `📚 Learn` `🌐 Browser` `🆓 Free`
 - **[SHAmory](https://shamory.com/)** — Memory/card game (and picture books) that teach
